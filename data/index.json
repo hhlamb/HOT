@@ -1,11 +1,11 @@
 {
- "last_updated": "2026-11-28T10:34:28+00:00",
- "total": 1370,
+ "last_updated": "2026-11-28T20:15:09+00:00",
+ "total": 1376,
  "months": [
   {
    "month": "2026-11",
    "file": "2026-11.jsonl",
-   "count": 785
+   "count": 791
   },
   {
    "month": "2026-10",
@@ -30,6 +30,6 @@
  ],
  "sources_total": 60,
  "sources_ok": 53,
- "with_summary": 1367,
+ "with_summary": 1373,
  "retention_days": 90
 }
