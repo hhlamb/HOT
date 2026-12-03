@@ -1,21 +1,21 @@
 {
- "last_updated": "2026-12-02T05:53:00+00:00",
- "total": 1483,
+ "last_updated": "2026-12-03T07:41:20+00:00",
+ "total": 1517,
  "months": [
   {
    "month": "2026-12",
    "file": "2026-12.jsonl",
-   "count": 27
+   "count": 54
   },
   {
    "month": "2026-11",
    "file": "2026-11.jsonl",
-   "count": 870
+   "count": 876
   },
   {
    "month": "2026-10",
    "file": "2026-10.jsonl",
-   "count": 478
+   "count": 479
   },
   {
    "month": "2026-09",
@@ -35,6 +35,6 @@
  ],
  "sources_total": 60,
  "sources_ok": 52,
- "with_summary": 1479,
+ "with_summary": 1513,
  "retention_days": 90
 }
