@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-05T20:38:35+00:00",
+ "last_updated": "2026-12-06T03:18:35+00:00",
  "total": 1571,
  "months": [
   {
@@ -34,7 +34,7 @@
   "跨境电商"
  ],
  "sources_total": 60,
- "sources_ok": 52,
+ "sources_ok": 24,
  "with_summary": 1568,
  "retention_days": 90
 }
