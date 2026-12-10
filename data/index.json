@@ -1,11 +1,11 @@
 {
- "last_updated": "2026-12-09T21:15:35+00:00",
- "total": 1679,
+ "last_updated": "2026-12-10T10:29:10+00:00",
+ "total": 1686,
  "months": [
   {
    "month": "2026-12",
    "file": "2026-12.jsonl",
-   "count": 190
+   "count": 199
   },
   {
    "month": "2026-11",
@@ -34,7 +34,7 @@
   "跨境电商"
  ],
  "sources_total": 60,
- "sources_ok": 51,
- "with_summary": 1675,
+ "sources_ok": 52,
+ "with_summary": 1682,
  "retention_days": 90
 }
